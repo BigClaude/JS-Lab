@@ -8,6 +8,4 @@ function countUp(n) {
 
     console.log(n);
 }
-
-// Testing the function
 countUp(5);
